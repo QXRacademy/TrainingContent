@@ -15,7 +15,7 @@
     "adaptive-expressions": "^4.15.0",
     "adaptivecards": "^2.10.0",
     "adaptivecards-templating": "^2.2.0",
-    "axios": "^0.24.0",
+    "axios": "^0.30.3",
     "base64url": "^3.0.1",
     "body-parser": "^1.19.1",
     "debug": "^4.3.3",
